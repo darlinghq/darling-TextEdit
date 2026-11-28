@@ -47,7 +47,7 @@
  
  */
 
-#define TextEditErrorDomain @"org.darlinghq.TextEdit"
+#define TextEditErrorDomain @"com.apple.TextEdit"
 
 enum {
     TextEditSaveErrorConvertedDocument = 1,

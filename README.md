@@ -13,4 +13,6 @@ Changes from the sample code:
   it fills in the build settings in `Info.plist`, converts the `.iconset`
   folders to `.icns` files and installs the compiled nibs from the archive.
 - The bundle identifier, the help book name and the error domain use
-  `org.darlinghq.TextEdit` instead of Apple's identifier.
+  `com.apple.TextEdit` and `com.apple.TextEdit.help`, as the application does on
+  macOS, so preferences are read from and written to the `com.apple.TextEdit`
+  defaults domain.
