@@ -208,11 +208,11 @@
 	<key>CFBundleHelpBookFolder</key>
 	<string>TextEdit.help</string>
 	<key>CFBundleHelpBookName</key>
-	<string>org.darlinghq.TextEdit.help</string>
+	<string>com.apple.TextEdit.help</string>
 	<key>CFBundleIconFile</key>
 	<string>Edit.icns</string>
 	<key>CFBundleIdentifier</key>
-	<string>org.darlinghq.TextEdit</string>
+	<string>com.apple.TextEdit</string>
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
